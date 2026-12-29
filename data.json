@@ -9400,7 +9400,7 @@
       "searchText": "Improved Movement: Elevated, Outdoor Blocking, Move Through. Passenger: 1.",
       "text": "Improved Movement: Elevated, Outdoor Blocking, Move Through. Passenger: 1.",
       "graphics": [],
-      "inlineContent": "[[Improved Movement]] [[Movement: Elevated]] [[Movement: Outdoor Blocking]] [[Movement: Move Through]]. [[Passenger]]: 1."
+      "inlineContent": "[[Improved Movement]] [[Movement: Elevated]] [[Movement: Outdoor Blocking]] [[Movement: Move Through]] [[Passenger]]: 1."
     },
     {
       "id": "27.7d",
@@ -9428,7 +9428,7 @@
       "searchText": "Improved Movement: Elevated, Outdoor Blocking, Move Through. Improved Targeting: \nAdjacent. Lines of fire drawn to or from this character are not blocked by elevated terrain \nor outdoor blocking terrain, and are hindered only if the line of fire is drawn to a square \nof hindering terrain that includes the target. This character can use Willpower, but \nsucceeds on a roll of ⚂ - ⚅. Protected: Pulse Wave.",
       "text": "Improved Movement: Elevated, Outdoor Blocking, Move Through. Improved Targeting: \nAdjacent. Lines of fire drawn to or from this character are not blocked by elevated terrain \nor outdoor blocking terrain, and are hindered only if the line of fire is drawn to a square \nof hindering terrain that includes the target. This character can use Willpower, but \nsucceeds on a roll of ⚂ - ⚅. Protected: Pulse Wave.",
       "graphics": [],
-      "inlineContent": "[[Improved Movement]]: [[Movement: Elevated]], [[Movement: Outdoor Blocking]], [[Movement: Move Through]]. [[Improved Targeting]]: [[Targeting: Adjacent]]. Lines of fire drawn to or from this character are not blocked by elevated terrain or outdoor blocking terrain, and are hindered only if the line of fire is drawn to a square of hindering terrain that includes the target. This character can use Willpower, but succeeds on a roll of ⚂ - ⚅. Protected: Pulse Wave."
+      "inlineContent": "[[Improved Movement]] [[Movement: Elevated]] [[Movement: Outdoor Blocking]] [[Movement: Move Through]] [[Improved Targeting]] [[Targeting: Adjacent]]. Lines of fire drawn to or from this character are not blocked by elevated terrain or outdoor blocking terrain, and are hindered only if the line of fire is drawn to a square of hindering terrain that includes the target. This character can use Willpower, but succeeds on a roll of ⚂ - ⚅. Protected: Pulse Wave."
     },
     {
       "id": "27.7f",
@@ -10458,7 +10458,7 @@
             "assets/keyphrase/flight-powers.png",
             "assets/keyphrase/passenger-light.png"
           ],
-          "inlineContent": "[[Improved Movement]]: [[Movement: Elevated]], [[Movement: Outdoor Blocking]], [[Movement: Move Through]]. [[Passenger]]: 1."
+          "inlineContent": "[[Improved Movement]] [[Movement: Elevated]] [[Movement: Outdoor Blocking]] [[Movement: Move Through]] [[Passenger]]: 1."
         },
         {
           "name": "Giant Reach: X",
@@ -10467,7 +10467,7 @@
             "assets/keyphrase/giant-reach.png"
           ],
           "icon": "assets/keyphrase/giant-reach-symbol.png",
-          "inlineContent": "When this character makes a close attack, instead of choosing an adjacent character (or characters, if able) for target(s), you may use [[Improved Targeting]]: [[Targeting: Hindering]] and target character(s) within X squares and line of fire."
+          "inlineContent": "When this character makes a close attack, instead of choosing an adjacent character (or characters, if able) for target(s), you may use [[Improved Targeting]] [[Targeting: Hindering]] and target character(s) within X squares and line of fire."
         },
         {
           "name": "Great Size",
@@ -10479,7 +10479,7 @@
           "diceIcons": [
             "assets/keyphrase/success-dice.png"
           ],
-          "inlineContent": "[[Improved Movement]]: [[Movement: Elevated]], [[Movement: Outdoor Blocking]], [[Movement: Move Through]]. [[Improved Targeting]]: [[Targeting: Adjacent]]. Lines of fire drawn to or from this character are not blocked by elevated terrain or outdoor blocking terrain, and are hindered only if the line of fire is drawn to a square of hindering terrain that includes the target. This character can use Willpower, but succeeds on a roll of [3] - [6]. Protected: Pulse Wave."
+          "inlineContent": "[[Improved Movement]] [[Movement: Elevated]] [[Movement: Outdoor Blocking]] [[Movement: Move Through]] [[Improved Targeting]] [[Targeting: Adjacent]]. Lines of fire drawn to or from this character are not blocked by elevated terrain or outdoor blocking terrain, and are hindered only if the line of fire is drawn to a square of hindering terrain that includes the target. This character can use Willpower, but succeeds on a roll of [3] - [6]. Protected: Pulse Wave."
         },
         {
           "name": "Immobile",

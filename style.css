@@ -1819,6 +1819,22 @@ body:not(.home-mode) #context{margin-top:3px}
  line-height:inherit;
 }
 .symbol-punctuation-group .inline-symbol-button{flex:none}
+/* Adjacent PAC/rule symbols follow the compact, uninterrupted printed PAC layout. */
+.symbol-run{
+ display:inline-flex;
+ align-items:center;
+ gap:.06em;
+ margin:0 .10em;
+ vertical-align:-.48em;
+ white-space:nowrap;
+ line-height:1;
+ max-width:100%;
+}
+.symbol-run > .inline-symbol-button{
+ flex:none;
+ min-width:0;
+ margin:0;
+}
 @media(max-width:620px){
  :root{--clix-panel-slope:9px;--clix-panel-edge:5px}
  #view .comic-reading-panel,.symbol-dialog .symbol-reference-panel.comic-reading-panel{
