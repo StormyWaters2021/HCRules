@@ -188,7 +188,7 @@ function symbolButton(key){
  b.setAttribute('aria-label','Explain '+item.name);
  if(item.image){const im=E('img','symbol-art'+(isMonochrome?' tone-monochrome-art':''));im.src=item.image;im.alt='';im.loading='lazy';cropInlineIcon(im);b.append(im)}
  else b.append(E('span','symbol-text-fallback',item.name));
- b.onclick=()=>showSymbolDialog(key);return b;
+ b.onclick=event=>{event?.stopPropagation();event?.preventDefault();showSymbolDialog(key)};return b;
 }
 function tokenContent(value,source){
  const node=E('span','tokenized-content');const re=/\[\[([^\]]+)\]\]/g;
@@ -221,7 +221,7 @@ function structuredBlocks(s){
 }
 function referenceData(ref){
  if(ref.type==='rule'){
-  const s=byId(ref.id);return s?{title:s.id+' '+s.title,source:'Comprehensive Rules',node:universalRuleText(s)}:null
+  const s=byId(ref.id);return s?{title:s.id+' '+s.title,source:'Comprehensive Rules',headingSymbol:s.headingSymbol,node:universalRuleText(s)}:null
  }
  if(ref.type==='back'||ref.type==='entry'||ref.type==='improved'||ref.type==='panel'){
   const back=findBack(ref.back);if(!back)return null;
@@ -305,7 +305,11 @@ function showSymbolDialog(key){
   for(const [partIndex,part] of parts.entries()){
    const paper=E('article','symbol-reference-panel comic-reading-panel');
    paper.dataset.panel=String(panel.querySelectorAll('.symbol-reference-panel').length%2);
-   if(!isCollection||partIndex===0)paper.append(E('h3','symbol-reference-title',result.title));
+   if(!isCollection||partIndex===0){
+    const heading=E('h3','symbol-reference-title',result.title);
+    if(result.headingSymbol)heading.append(document.createTextNode(' '),symbolButton(result.headingSymbol));
+    paper.append(heading);
+   }
    const contents=E('div','symbol-reference-text');
    contents.append(part);
    paper.append(contents);
@@ -389,10 +393,12 @@ function symbolRule(s){
  return div;
 }
 const RULE_DATE='July 1, 2026', PAC_DATE='October 3, 2022';
-function setHeading(title,eyebrow='',subtitle=''){
+function setHeading(title,eyebrow='',subtitle='',headingSymbol=null){
  const c=$('context');c.replaceChildren();
  // Page title and effective date provide the context; no redundant eyebrow labels.
- c.append(E('h1','',title));
+ const heading=E('h1','',title);
+ if(headingSymbol)heading.append(document.createTextNode(' '),symbolButton(headingSymbol));
+ c.append(heading);
  // The effective date belongs directly beneath the current heading.
  const date=mode==='pac'?PAC_DATE:RULE_DATE;
  if(mode==='pac'||mode==='rules')c.append(E('p','effective-date','Effective '+date));
@@ -1122,7 +1128,7 @@ function keyphraseText(e,b){
 function showBack(b,host=null){
  if(!host)setHeading(b.name,'PAC - Back');const v=host||$('view');
  if(b.id==='back-0'&&Array.isArray(b.entries)){
-  for(const e of b.entries){const parts=textContentPieces(e.text,{type:'back',id:b.id});parts.forEach((part,i)=>{const article=E('section','rule-paper comic-reading-panel inherent-entry');article.dataset.panel=String(i%2);if(i===0)article.append(E('h2','',e.name));article.append(part);v.append(article)})}
+  for(const e of b.entries){const parts=textContentPieces(e.inlineContent||e.text,{type:'back',id:b.id},Boolean(e.inlineContent));parts.forEach((part,i)=>{const article=E('section','rule-paper comic-reading-panel inherent-entry');article.dataset.panel=String(i%2);if(i===0)article.append(E('h2','',e.name));article.append(part);v.append(article)})}
  }else if(b.id==='back-1'&&Array.isArray(b.entries)){
   for(const row of b.entries){
    const wrap=E('section','improved-row comic-reading-panel');wrap.dataset.panel=String(b.entries.indexOf(row)%2);
@@ -1147,7 +1153,8 @@ function showBack(b,host=null){
     const article=E('section','rule-paper comic-reading-panel keyphrase-entry');article.dataset.panel=String(b.entries.indexOf(entry)%2);
     const heading=E('div','keyphrase-heading');
     const headIcons={Flight:'speed/flight_white.png','Giant Reach: X':'damage/giant_white.png', 'Great Size':'damage/colossal_white.png',Swim:'speed/swim_white.png','Tiny Size':'damage/tiny_white.png'};
-    if(headIcons[entry.name]){const icon=E('img','pac-source-heading');icon.src=pacIconBase+headIcons[entry.name];icon.alt=entry.name+' symbol';heading.append(icon)}
+    if(entry.headingSymbol)heading.append(symbolButton(entry.headingSymbol));
+    else if(headIcons[entry.name]){const icon=E('img','pac-source-heading');icon.src=pacIconBase+headIcons[entry.name];icon.alt=entry.name+' symbol';heading.append(icon)}
     heading.append(E('h2','',entry.name));article.append(heading);
     article.append(keyphraseText(entry,b));v.append(article);
   }
@@ -1199,7 +1206,7 @@ function appendReadingPanels(host,parts,cls=''){
 }
 function appendRulePanels(host,s,cls=''){appendReadingPanels(host,ruleContentPieces(s),cls)}
 function family(s){return db.sections.filter(x=>x.id.startsWith(s.id)&&x.id!==s.id&&x.level===s.level+1)}
-function showRule(s){setHeading(s.id+' '+s.title,'Comprehensive Rules','July 1, 2026 · source page '+Math.max(1,s.page-17));const v=$('view');appendRulePanels(v,s);const children=family(s);if(children.length){v.append(E('h2','group-head','SUBSECTIONS'));const stack=E('div','stack');children.forEach(c=>stack.append(row(c.id,c.title,()=>enter(c))));v.append(stack)}const tools=E('div','rule-tools');tools.append(button('Copy link',()=>navigator.clipboard?.writeText(location.href),'small-action'));v.append(tools)}
+function showRule(s){setHeading(s.id+' '+s.title,'Comprehensive Rules','July 1, 2026 · source page '+Math.max(1,s.page-17),s.headingSymbol);const v=$('view');appendRulePanels(v,s);const children=family(s);if(children.length){v.append(E('h2','group-head','SUBSECTIONS'));const stack=E('div','stack');children.forEach(c=>stack.append(row(c.id,c.title,()=>enter(c))));v.append(stack)}const tools=E('div','rule-tools');tools.append(button('Copy link',()=>navigator.clipboard?.writeText(location.href),'small-action'));v.append(tools)}
 function enter(s){if(s.level===1)move(['chapter:'+s.id]);else if(s.level===2)move(['chapter:'+s.chapter,'section:'+s.id]);else move(['chapter:'+s.chapter,'section:'+s.id.match(/^\d+\.\d+/)?.[0],'rule:'+s.id])}
 function decorateRulePanels(stack){
  stack.classList.add('comic-paper-stack');
@@ -1262,7 +1269,9 @@ function makeRulesAccordion(rule,index=0,searchResult=false){
  const summary=E('summary','entry comic-paper-row rules-accordion-heading');
  summary.dataset.panel=String(index%2);
  if(rule.id)summary.append(E('span','num',rule.id));
- summary.append(E('span','label',rule.title));
+ const label=E('span','label',rule.title);
+ if(rule.headingSymbol)label.append(document.createTextNode(' '),symbolButton(rule.headingSymbol));
+ summary.append(label);
  details.append(summary);
  const contents=E('div','rules-accordion-body');
  details.append(contents);

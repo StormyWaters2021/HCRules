@@ -591,7 +591,7 @@
           "h": 14.1
         }
       ],
-      "inlineContent": "[[PDF:1.3h:1]]is a Size sy[[PDF:1.3h:0]]mbol that grants the Giant Reach: 3 and Great Size keyphrases. [SEE \n21.2 Size for more details.]"
+      "inlineContent": "[[PDF:1.3h:1]] is a Size symbol that grants the Giant Reach: 3 and Great Size keyphrases. [SEE \n21.2 Size for more details.]"
     },
     {
       "id": "1.3i",
@@ -3304,7 +3304,8 @@
       "chapter": "12",
       "searchText": "Every character has a number of [BOLT]’s next to their range value. The number of bolts \nis the maximum number of different targets the character may target with a single attack, \nthough it does not have to use that maximum. \nWhen making a close attack against multiple targets, each target must be adjacent. When \nmaking a range attack against multiple targets, each target must be within range and line \nof fire.  \nCharacters always have a minimum one [BOLT] regardless of effects.",
       "text": "Every character has a number of [BOLT]’s next to their range value. The number of bolts \nis the maximum number of different targets the character may target with a single attack, \nthough it does not have to use that maximum. \nWhen making a close attack against multiple targets, each target must be adjacent. When \nmaking a range attack against multiple targets, each target must be within range and line \nof fire.  \nCharacters always have a minimum one [BOLT] regardless of effects.",
-      "graphics": []
+      "graphics": [],
+      "inlineContent": "Every character has a number of [[Combat: Target]]’s next to their range value. The number of bolts  is the maximum number of different targets the character may target with a single attack,  though it does not have to use that maximum.  When making a close attack against multiple targets, each target must be adjacent. When  making a range attack against multiple targets, each target must be within range and line  of fire.   Characters always have a minimum one [[Combat: Target]] regardless of effects."
     },
     {
       "id": "12.1b",
@@ -4722,7 +4723,8 @@
       "chapter": "16",
       "searchText": "If a character moves across the red line of elevation they must immediately stop moving, \nunless they have Improved Movement: Elevated or moved through a transition square \nwhen they crossed the red line.",
       "text": "If a character moves across the red line of elevation they must immediately stop moving, \nunless they have Improved Movement: Elevated or moved through a transition square \nwhen they crossed the red line.",
-      "graphics": []
+      "graphics": [],
+      "inlineContent": "If a character moves across the red line of elevation they must immediately stop moving,  unless they have [[Improved Movement]] [[Movement: Elevated]] or moved through a transition square  when they crossed the red line."
     },
     {
       "id": "16.5b",
@@ -8509,7 +8511,8 @@
       "chapter": "27",
       "searchText": "Improved Movement: Elevated, Outdoor Blocking, Move Through.",
       "text": "Improved Movement: Elevated, Outdoor Blocking, Move Through.",
-      "graphics": []
+      "graphics": [],
+      "inlineContent": "[[Improved Movement]] [[Movement: Elevated]] [[Movement: Outdoor Blocking]] [[Movement: Move Through]]."
     },
     {
       "id": "27.1c",
@@ -8522,7 +8525,8 @@
       "chapter": "27",
       "searchText": "MOVE: Improved Movement: Elevated, Blocking, Characters. Move.",
       "text": "MOVE: Improved Movement: Elevated, Blocking, Characters. Move.",
-      "graphics": []
+      "graphics": [],
+      "inlineContent": "MOVE: [[Improved Movement]] [[Movement: Elevated]] [[Movement: Blocking]] [[Movement: Characters]]. Move."
     },
     {
       "id": "27.1d",
@@ -8535,7 +8539,8 @@
       "chapter": "27",
       "searchText": "This character can’t use Improved Abilities.",
       "text": "This character can’t use Improved Abilities.",
-      "graphics": []
+      "graphics": [],
+      "inlineContent": "This character can’t use [[Improved Movement]] or [[Improved Targeting]] (Improved Abilities)."
     },
     {
       "id": "27.1e",
@@ -8613,7 +8618,8 @@
       "chapter": "27",
       "searchText": "POWER: Halve range, Passenger:0. Move, then make an attack, then move up to your \nspeed value minus the number of squares just moved.",
       "text": "POWER: Halve range, Passenger:0. Move, then make an attack, then move up to your \nspeed value minus the number of squares just moved.",
-      "graphics": []
+      "graphics": [],
+      "inlineContent": "POWER: Halve range, [[Passenger]]: 0. Move, then make an attack, then move up to your  speed value minus the number of squares just moved."
     },
     {
       "id": "27.1k",
@@ -8691,7 +8697,8 @@
       "chapter": "27",
       "searchText": "RANGE: Range 4, Improved Targeting: Characters, Adjacent. Other characters within \nrange can’t use powers or abilities. Make a range attack targeting all other characters \nwithin range and line of fire, including at least one opposing character, using printed \ndefense values for each targeted character. Each hit character is dealt 1 damage instead of \nnormal damage.",
       "text": "RANGE: Range 4, Improved Targeting: Characters, Adjacent. Other characters within \nrange can’t use powers or abilities. Make a range attack targeting all other characters \nwithin range and line of fire, including at least one opposing character, using printed \ndefense values for each targeted character. Each hit character is dealt 1 damage instead of \nnormal damage.",
-      "graphics": []
+      "graphics": [],
+      "inlineContent": "RANGE: Range 4, [[Improved Targeting]] [[Targeting: Characters]] [[Targeting: Adjacent]]. Other characters within  range can’t use powers or abilities. Make a range attack targeting all other characters  within range and line of fire, including at least one opposing character, using printed  defense values for each targeted character. Each hit character is dealt 1 damage instead of  normal damage."
     },
     {
       "id": "27.2d",
@@ -9172,7 +9179,8 @@
       "chapter": "27",
       "searchText": "This character does not have to end its movement when crossing a boundary of Elevated \nterrain.",
       "text": "This character does not have to end its movement when crossing a boundary of Elevated \nterrain.",
-      "graphics": []
+      "graphics": [],
+      "headingSymbol": "Movement: Elevated"
     },
     {
       "id": "27.5b",
@@ -9185,7 +9193,8 @@
       "chapter": "27",
       "searchText": "This character can move through Blocking terrain.",
       "text": "This character can move through Blocking terrain.",
-      "graphics": []
+      "graphics": [],
+      "headingSymbol": "Movement: Blocking"
     },
     {
       "id": "27.5c",
@@ -9198,7 +9207,8 @@
       "chapter": "27",
       "searchText": "This character can move through Outdoor Blocking terrain.",
       "text": "This character can move through Outdoor Blocking terrain.",
-      "graphics": []
+      "graphics": [],
+      "headingSymbol": "Movement: Outdoor Blocking"
     },
     {
       "id": "27.5d",
@@ -9211,7 +9221,8 @@
       "chapter": "27",
       "searchText": "This character can move through Blocking terrain. When they do, immediately destroy \nany Blocking terrain moved through.",
       "text": "This character can move through Blocking terrain. When they do, immediately destroy \nany Blocking terrain moved through.",
-      "graphics": []
+      "graphics": [],
+      "headingSymbol": "Movement: Destroy Blocking"
     },
     {
       "id": "27.5e",
@@ -9224,7 +9235,8 @@
       "chapter": "27",
       "searchText": "This character automatically breaks away and can move through squares adjacent to or \noccupied by opposing characters without stopping.",
       "text": "This character automatically breaks away and can move through squares adjacent to or \noccupied by opposing characters without stopping.",
-      "graphics": []
+      "graphics": [],
+      "headingSymbol": "Movement: Characters"
     },
     {
       "id": "27.5f",
@@ -9237,7 +9249,8 @@
       "chapter": "27",
       "searchText": "This character can move through squares occupied by or adjacent to opposing characters \nwithout stopping (they still must break away).",
       "text": "This character can move through squares occupied by or adjacent to opposing characters \nwithout stopping (they still must break away).",
-      "graphics": []
+      "graphics": [],
+      "headingSymbol": "Movement: Move Through"
     },
     {
       "id": "27.6",
@@ -9263,7 +9276,8 @@
       "chapter": "27",
       "searchText": "Lines of fire drawn by this character are not blocked by Elevated terrain.",
       "text": "Lines of fire drawn by this character are not blocked by Elevated terrain.",
-      "graphics": []
+      "graphics": [],
+      "headingSymbol": "Targeting: Elevated"
     },
     {
       "id": "27.6b",
@@ -9276,7 +9290,8 @@
       "chapter": "27",
       "searchText": "Lines of fire drawn by this character can’t be hindered.",
       "text": "Lines of fire drawn by this character can’t be hindered.",
-      "graphics": []
+      "graphics": [],
+      "headingSymbol": "Targeting: Hindering"
     },
     {
       "id": "27.6c",
@@ -9289,7 +9304,8 @@
       "chapter": "27",
       "searchText": "Lines of fire drawn by this character are not blocked by Blocking terrain.",
       "text": "Lines of fire drawn by this character are not blocked by Blocking terrain.",
-      "graphics": []
+      "graphics": [],
+      "headingSymbol": "Targeting: Blocking"
     },
     {
       "id": "27.6d",
@@ -9302,7 +9318,8 @@
       "chapter": "27",
       "searchText": "Once per range attack, this character can draw a line of fire through one piece of \nBlocking terrain. Immediately after the attack resolves, destroy that piece of Blocking.",
       "text": "Once per range attack, this character can draw a line of fire through one piece of \nBlocking terrain. Immediately after the attack resolves, destroy that piece of Blocking.",
-      "graphics": []
+      "graphics": [],
+      "headingSymbol": "Targeting: Destroy Blocking"
     },
     {
       "id": "27.6e",
@@ -9315,7 +9332,8 @@
       "chapter": "27",
       "searchText": "Lines of fire drawn by this character are not blocked by characters.",
       "text": "Lines of fire drawn by this character are not blocked by characters.",
-      "graphics": []
+      "graphics": [],
+      "headingSymbol": "Targeting: Characters"
     },
     {
       "id": "27.6f",
@@ -9328,7 +9346,8 @@
       "chapter": "27",
       "searchText": "This character can make range attacks while adjacent to opposing characters.",
       "text": "This character can make range attacks while adjacent to opposing characters.",
-      "graphics": []
+      "graphics": [],
+      "headingSymbol": "Targeting: Adjacent"
     },
     {
       "id": "27.7",
@@ -9380,7 +9399,8 @@
       "chapter": "27",
       "searchText": "Improved Movement: Elevated, Outdoor Blocking, Move Through. Passenger: 1.",
       "text": "Improved Movement: Elevated, Outdoor Blocking, Move Through. Passenger: 1.",
-      "graphics": []
+      "graphics": [],
+      "inlineContent": "[[Improved Movement]] [[Movement: Elevated]] [[Movement: Outdoor Blocking]] [[Movement: Move Through]]. [[Passenger]]: 1."
     },
     {
       "id": "27.7d",
@@ -9393,7 +9413,8 @@
       "chapter": "27",
       "searchText": "When this character makes a close attack, instead of choosing an adjacent character (or \ncharacters, if able) for target(s), you may use Improved Targeting: Hindering and target \ncharacter(s) within X squares and line of fire.",
       "text": "When this character makes a close attack, instead of choosing an adjacent character (or \ncharacters, if able) for target(s), you may use Improved Targeting: Hindering and target \ncharacter(s) within X squares and line of fire.",
-      "graphics": []
+      "graphics": [],
+      "inlineContent": "When this character makes a close attack, instead of choosing an adjacent character (or  characters, if able) for target(s), you may use [[Improved Targeting]] [[Targeting: Hindering]] and target  character(s) within X squares and line of fire."
     },
     {
       "id": "27.7e",
@@ -9404,9 +9425,10 @@
       "endPage": 105,
       "endY": 99.97,
       "chapter": "27",
-      "searchText": "Improved Movement: Elevated, Outdoor Blocking, Move Through. Improved Targeting: \nor outdoor blocking terrain, and are hindered only if the line of fire is drawn to a square \nof hindering terrain that includes the target. This character can use Willpower, but \nsucceeds on a roll of ⚂ - ⚅. Protected: Pulse Wave.",
+      "searchText": "Improved Movement: Elevated, Outdoor Blocking, Move Through. Improved Targeting: \nAdjacent. Lines of fire drawn to or from this character are not blocked by elevated terrain \nor outdoor blocking terrain, and are hindered only if the line of fire is drawn to a square \nof hindering terrain that includes the target. This character can use Willpower, but \nsucceeds on a roll of ⚂ - ⚅. Protected: Pulse Wave.",
       "text": "Improved Movement: Elevated, Outdoor Blocking, Move Through. Improved Targeting: \nAdjacent. Lines of fire drawn to or from this character are not blocked by elevated terrain \nor outdoor blocking terrain, and are hindered only if the line of fire is drawn to a square \nof hindering terrain that includes the target. This character can use Willpower, but \nsucceeds on a roll of ⚂ - ⚅. Protected: Pulse Wave.",
-      "graphics": []
+      "graphics": [],
+      "inlineContent": "[[Improved Movement]]: [[Movement: Elevated]], [[Movement: Outdoor Blocking]], [[Movement: Move Through]]. [[Improved Targeting]]: [[Targeting: Adjacent]]. Lines of fire drawn to or from this character are not blocked by elevated terrain or outdoor blocking terrain, and are hindered only if the line of fire is drawn to a square of hindering terrain that includes the target. This character can use Willpower, but succeeds on a roll of ⚂ - ⚅. Protected: Pulse Wave."
     },
     {
       "id": "27.7f",
@@ -9484,7 +9506,8 @@
       "chapter": "27",
       "searchText": "This character can use the Carry ability to carry up to X characters, including characters \nthat are the same size. A character with Passenger: 0 can’t use the Carry ability.",
       "text": "This character can use the Carry ability to carry up to X characters, including characters \nthat are the same size. A character with Passenger: 0 can’t use the Carry ability.",
-      "graphics": []
+      "graphics": [],
+      "inlineContent": "This character can use the Carry ability to carry up to X characters, including characters  that are the same size. A character with [[Passenger]]: 0 can’t use the Carry ability."
     },
     {
       "id": "27.7l",
@@ -9718,7 +9741,8 @@
       "chapter": "27",
       "searchText": "CLOSE: If this character is holding a terrain marker, make a close attack modifying \ndamage by the terrain marker’s Damage [BURST] modifier (indicated by the +X). After \nresolutions destroy that terrain marker without generating debris.",
       "text": "CLOSE: If this character is holding a terrain marker, make a close attack modifying \ndamage by the terrain marker’s Damage [BURST] modifier (indicated by the +X). After \nresolutions destroy that terrain marker without generating debris.",
-      "graphics": []
+      "graphics": [],
+      "inlineContent": "CLOSE: If this character is holding a terrain marker, make a close attack modifying  damage by the terrain marker’s Damage [[Terrain: Damage]] modifier (indicated by the +X). After  resolutions destroy that terrain marker without generating debris."
     },
     {
       "id": "27.8i",
@@ -9731,7 +9755,8 @@
       "chapter": "27",
       "searchText": "RANGE: If this character is holding a terrain marker, make a range attack targeting a \nsingle character within line of fire and the terrain marker’s Range [BOLT] value. Instead \nof normal damage, deal damage equal to the terrain marker’s Damage [BURST] value \n(Indicated by the number without a +.) If a terrain does not have a printed Range value, \nthe default is 4. If a terrain marker does not have a printed Damage value, the default \nvalue is 2. After resolutions destroy that terrain marker without generating debris.",
       "text": "RANGE: If this character is holding a terrain marker, make a range attack targeting a \nsingle character within line of fire and the terrain marker’s Range [BOLT] value. Instead \nof normal damage, deal damage equal to the terrain marker’s Damage [BURST] value \n(Indicated by the number without a +.) If a terrain does not have a printed Range value, \nthe default is 4. If a terrain marker does not have a printed Damage value, the default \nvalue is 2. After resolutions destroy that terrain marker without generating debris.",
-      "graphics": []
+      "graphics": [],
+      "inlineContent": "RANGE: If this character is holding a terrain marker, make a range attack targeting a  single character within line of fire and the terrain marker’s Range [[Terrain: Range]] value. Instead  of normal damage, deal damage equal to the terrain marker’s Damage [[Terrain: Damage]] value  (Indicated by the number without a +.) If a terrain does not have a printed Range value,  the default is 4. If a terrain marker does not have a printed Damage value, the default  value is 2. After resolutions destroy that terrain marker without generating debris."
     }
   ],
   "pac": [
@@ -9755,7 +9780,8 @@
       "searchText": "(When this character moves, they can change elevation without \nstopping movement, can move through outdoor blocking terrain, and can move through squares occupied \nby or adjacent to opposing characters without stopping. They still must break away.)",
       "text": "(When this character moves, they can change elevation without \nstopping movement, can move through outdoor blocking terrain, and can move through squares occupied \nby or adjacent to opposing characters without stopping. They still must break away.)",
       "icon": "assets/icons/pac-speed-1.png",
-      "symbolToken": "[[Combat: Speed: run]]"
+      "symbolToken": "[[Combat: Speed: run]]",
+      "inlineContent": "[[Improved Movement]] [[Movement: Elevated]] [[Movement: Outdoor Blocking]] [[Movement: Move Through]] (When this character moves, they can change elevation without stopping movement, can move through outdoor blocking terrain, and can move through squares occupied by or adjacent to opposing characters without stopping. They still must break away.)"
     },
     {
       "id": "pac-speed-2",
@@ -9766,7 +9792,8 @@
       "searchText": "MOVE: \n (For this action, this character automatically \nbreaks away, can change elevation without stopping movement, can move through blocking terrain \nbut can’t end movement in blocking terrain, and can move through squares adjacent to or occupied by \nopposing characters without stopping.) Move.",
       "text": "MOVE: \n (For this action, this character automatically \nbreaks away, can change elevation without stopping movement, can move through blocking terrain \nbut can’t end movement in blocking terrain, and can move through squares adjacent to or occupied by \nopposing characters without stopping.) Move.",
       "icon": "assets/icons/pac-speed-2.png",
-      "symbolToken": "[[Combat: Speed: run]]"
+      "symbolToken": "[[Combat: Speed: run]]",
+      "inlineContent": "MOVE: [[Improved Movement]] [[Movement: Elevated]] [[Movement: Blocking]] [[Movement: Characters]] (For this action, this character automatically breaks away, can change elevation without stopping movement, can move through blocking terrain but can’t end movement in blocking terrain, and can move through squares adjacent to or occupied by opposing characters without stopping.) Move."
     },
     {
       "id": "pac-speed-3",
@@ -9845,7 +9872,7 @@
       "text": "POWER: Halve range,  :0. \n (For this action, this character \nhalves range, can’t carry, and can move through squares occupied by or adjacent to opposing character \nwithout stopping. They still must break away). Move, then make an attack, then move up to your speed \nvalue minus the number of squares just moved.",
       "icon": "assets/icons/pac-speed-9.png",
       "symbolToken": "[[Combat: Speed: run]]",
-      "inlineContent": "POWER: Halve range, [[Passenger]]: 0.  (For this action, this character halves range, can’t carry, and can move through squares occupied by or adjacent to opposing character without stopping. They still must break away). Move, then make an attack, then move up to your speed value minus the number of squares just moved."
+      "inlineContent": "POWER: Halve range, [[Passenger]]: 0. [[Improved Movement]] [[Movement: Move Through]] (For this action, this character halves range, can’t carry, and can move through squares occupied by or adjacent to opposing character without stopping. They still must break away). Move, then make an attack, then move up to your speed value minus the number of squares just moved."
     },
     {
       "id": "pac-speed-10",
@@ -10305,11 +10332,13 @@
         },
         {
           "name": "CLOSE Terrain Action",
-          "text": "CLOSE: If this character is holding a terrain marker, make a close attack modifying damage by the terrain marker’s Damage [BURST] modifier (indicated by the +X). If a terrain does not have a printed Damage modifier, the default modifier is +1. After resolutions destroy that terrain marker without generating debris."
+          "text": "CLOSE: If this character is holding a terrain marker, make a close attack modifying damage by the terrain marker’s Damage [BURST] modifier (indicated by the +X). If a terrain does not have a printed Damage modifier, the default modifier is +1. After resolutions destroy that terrain marker without generating debris.",
+          "inlineContent": "CLOSE: If this character is holding a terrain marker, make a close attack modifying damage by the terrain marker’s Damage [[Terrain: Damage]] modifier (indicated by the +X). If a terrain does not have a printed Damage modifier, the default modifier is +1. After resolutions destroy that terrain marker without generating debris."
         },
         {
           "name": "RANGE Terrain Action",
-          "text": "RANGE: If this character is holding a terrain marker, make a range attack targeting a single character within line of fire and the terrain marker’s Range [BOLT] value. Instead of normal damage, deal damage equal to the terrain marker’s Damage [BURST] value (Indicated by the first listed number.) If a terrain does not have a printed Range value, the default is 4. If a terrain marker does not have a printed Damage value, the default value is 2. After resolutions destroy that terrain marker without generating debris."
+          "text": "RANGE: If this character is holding a terrain marker, make a range attack targeting a single character within line of fire and the terrain marker’s Range [BOLT] value. Instead of normal damage, deal damage equal to the terrain marker’s Damage [BURST] value (Indicated by the first listed number.) If a terrain does not have a printed Range value, the default is 4. If a terrain marker does not have a printed Damage value, the default value is 2. After resolutions destroy that terrain marker without generating debris.",
+          "inlineContent": "RANGE: If this character is holding a terrain marker, make a range attack targeting a single character within line of fire and the terrain marker’s Range [[Terrain: Range]] value. Instead of normal damage, deal damage equal to the terrain marker’s Damage [[Terrain: Damage]] value (Indicated by the first listed number.) If a terrain does not have a printed Range value, the default is 4. If a terrain marker does not have a printed Damage value, the default value is 2. After resolutions destroy that terrain marker without generating debris."
         }
       ]
     },
@@ -10414,7 +10443,8 @@
       "entries": [
         {
           "name": "Autonomous",
-          "text": "This character’s non-FREE actions don’t count for your action total."
+          "text": "This character’s non-FREE actions don’t count for your action total.",
+          "headingSymbol": "Combat: Attack: autonomous"
         },
         {
           "name": "Evade",
@@ -10477,7 +10507,8 @@
           "inlineIcons": [
             "assets/keyphrase/passenger-light.png"
           ],
-          "inlineContent": "This character can use the Carry ability to carry up to X characters, including characters that are the same size. A character with [[Passenger]]: 0 can’t use the Carry ability."
+          "inlineContent": "This character can use the Carry ability to carry up to X characters, including characters that are the same size. A character with [[Passenger]]: 0 can’t use the Carry ability.",
+          "headingSymbol": "Passenger"
         },
         {
           "name": "Protected: Outwit",
