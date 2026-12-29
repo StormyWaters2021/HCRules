@@ -1744,5 +1744,19 @@
         "id": "17.9d"
       }
     ]
+  },
+  "Combat: Target": {
+    "name": "Target Symbol (Bolt)",
+    "image": "assets/combat/bolt.png",
+    "references": [
+      {
+        "type": "rule",
+        "id": "1.3b"
+      },
+      {
+        "type": "rule",
+        "id": "12.1a"
+      }
+    ]
   }
 }
