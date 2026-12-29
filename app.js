@@ -191,25 +191,31 @@ function symbolButton(key){
  b.onclick=event=>{event?.stopPropagation();event?.preventDefault();showSymbolDialog(key)};return b;
 }
 function tokenContent(value,source){
- const node=E('span','tokenized-content');const re=/\[\[([^\]]+)\]\]/g;
+ const node=E('span','tokenized-content'),text=String(value||''),re=/\[\[([^\]]+)\]\]/g;
  let prev=0,m;
- while((m=re.exec(String(value||'')))){
-  node.append(linkedLine(value.slice(prev,m.index),source));
-  // Treat an icon, its colon, and the following value as one token.
-  // This avoids breaks either before the colon or between ":" and "4".
-  const suffix=String(value).slice(re.lastIndex);
+ while((m=re.exec(text))){
+  node.append(linkedLine(text.slice(prev,m.index),source));
+  // Keep consecutive symbols in one compact run without merging their buttons.
+  const keys=[m[1]];let next;
+  while((next=/^[ \t]*(?:\r?\n[ \t]*)?\[\[([^\]]+)\]\]/.exec(text.slice(re.lastIndex)))){
+   keys.push(next[1]);re.lastIndex+=next[0].length;
+  }
+  const icons=keys.length===1?symbolButton(keys[0]):E('span','symbol-run');
+  if(keys.length>1)for(const key of keys)icons.append(symbolButton(key));
+  // Keep genuine punctuation and numeric values attached to the preceding icon.
+  const suffix=text.slice(re.lastIndex);
   const colonValue=suffix.match(/^[ \t]*:[ \t\r\n]*[0-9+\-][^\s,;]*/);
   const punctuation=suffix.match(/^[ \t]*[:;,]/);
   if(colonValue||punctuation){
    const matched=colonValue||punctuation;
    const group=E('span','symbol-punctuation-group');
-   group.append(symbolButton(m[1]),document.createTextNode(matched[0].replace(/\s+/g,' ')));
+   group.append(icons,document.createTextNode(matched[0].replace(/\s+/g,' ')));
    node.append(group);
    re.lastIndex+=matched[0].length;
-  }else node.append(symbolButton(m[1]));
+  }else node.append(icons);
   prev=re.lastIndex;
  }
- node.append(linkedLine(value.slice(prev),source));return node;
+ node.append(linkedLine(text.slice(prev),source));return node;
 }
 function structuredBlocks(s){
  const root=E('div','verbatim structured-content'),source={type:'rule',id:s.id};
