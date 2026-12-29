@@ -139,6 +139,10 @@
         "entry": "Giant Reach: X"
       },
       {
+        "type": "rule",
+        "id": "1.3g"
+      },
+      {
         "type": "back",
         "back": "back-2",
         "entry": "Great Size"
@@ -161,6 +165,10 @@
         "type": "back",
         "back": "back-2",
         "entry": "Giant Reach: X"
+      },
+      {
+        "type": "rule",
+        "id": "1.3h"
       },
       {
         "type": "back",
@@ -359,6 +367,10 @@
         "entry": "Giant Reach: X"
       },
       {
+        "type": "rule",
+        "id": "1.3g"
+      },
+      {
         "type": "back",
         "back": "back-2",
         "entry": "Great Size"
@@ -381,6 +393,10 @@
         "type": "back",
         "back": "back-2",
         "entry": "Giant Reach: X"
+      },
+      {
+        "type": "rule",
+        "id": "1.3h"
       },
       {
         "type": "back",
@@ -925,6 +941,10 @@
         "entry": "Giant Reach: X"
       },
       {
+        "type": "rule",
+        "id": "1.3g"
+      },
+      {
         "type": "back",
         "back": "back-2",
         "entry": "Great Size"
@@ -943,6 +963,10 @@
         "type": "back",
         "back": "back-2",
         "entry": "Giant Reach: X"
+      },
+      {
+        "type": "rule",
+        "id": "1.3g"
       },
       {
         "type": "back",
@@ -965,6 +989,10 @@
         "entry": "Giant Reach: X"
       },
       {
+        "type": "rule",
+        "id": "1.3h"
+      },
+      {
         "type": "back",
         "back": "back-2",
         "entry": "Great Size"
@@ -983,6 +1011,10 @@
         "type": "back",
         "back": "back-2",
         "entry": "Giant Reach: X"
+      },
+      {
+        "type": "rule",
+        "id": "1.3h"
       },
       {
         "type": "back",
@@ -1376,6 +1408,10 @@
       {
         "type": "rule",
         "id": "21.2a"
+      },
+      {
+        "type": "rule",
+        "id": "1.3g"
       }
     ]
   },
@@ -1386,6 +1422,10 @@
       {
         "type": "rule",
         "id": "21.2a"
+      },
+      {
+        "type": "rule",
+        "id": "1.3h"
       }
     ]
   },

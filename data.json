@@ -591,7 +591,7 @@
           "h": 14.1
         }
       ],
-      "inlineContent": "[[PDF:1.3h:1]]is a Size sy[[PDF:1.3h:0]]mbol that grants the Giant Reach: 3 and Great Size keyphrases. [SEE \n21.2 Size for more details.]"
+      "inlineContent": "[[PDF:1.3h:1]] is a Size symbol that grants the Giant Reach: 3 and Great Size keyphrases. [SEE \n21.2 Size for more details.]"
     },
     {
       "id": "1.3i",
@@ -9404,9 +9404,10 @@
       "endPage": 105,
       "endY": 99.97,
       "chapter": "27",
-      "searchText": "Improved Movement: Elevated, Outdoor Blocking, Move Through. Improved Targeting: \nor outdoor blocking terrain, and are hindered only if the line of fire is drawn to a square \nof hindering terrain that includes the target. This character can use Willpower, but \nsucceeds on a roll of ⚂ - ⚅. Protected: Pulse Wave.",
+      "searchText": "Improved Movement: Elevated, Outdoor Blocking, Move Through. Improved Targeting: \nAdjacent. Lines of fire drawn to or from this character are not blocked by elevated terrain \nor outdoor blocking terrain, and are hindered only if the line of fire is drawn to a square \nof hindering terrain that includes the target. This character can use Willpower, but \nsucceeds on a roll of ⚂ - ⚅. Protected: Pulse Wave.",
       "text": "Improved Movement: Elevated, Outdoor Blocking, Move Through. Improved Targeting: \nAdjacent. Lines of fire drawn to or from this character are not blocked by elevated terrain \nor outdoor blocking terrain, and are hindered only if the line of fire is drawn to a square \nof hindering terrain that includes the target. This character can use Willpower, but \nsucceeds on a roll of ⚂ - ⚅. Protected: Pulse Wave.",
-      "graphics": []
+      "graphics": [],
+      "inlineContent": "[[Improved Movement]]: [[Movement: Elevated]], [[Movement: Outdoor Blocking]], [[Movement: Move Through]]. [[Improved Targeting]]: [[Targeting: Adjacent]]. Lines of fire drawn to or from this character are not blocked by elevated terrain or outdoor blocking terrain, and are hindered only if the line of fire is drawn to a square of hindering terrain that includes the target. This character can use Willpower, but succeeds on a roll of ⚂ - ⚅. Protected: Pulse Wave."
     },
     {
       "id": "27.7f",
